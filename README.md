@@ -59,11 +59,13 @@ To switch the TV on from the phone, look in the TV settings for **Turn on via Wi
 
 ## Tested on
 
+I used my Mac to install the public release (v1.0.0) on my iPhone. It worked well on the one TV model I’ve tested so far.
+
 | TV | webOS | iPhone | Result |
 |---|---|---|---|
 | LG 43UM7340PVA | 4.1 | iPhone 16, iOS 27 | Works |
 
-This public version was installed from a Mac with the steps above and tried on this TV. To report another model, open **Issues > New issue > My TV report**.
+Tried it on another model? [Share your TV report](https://github.com/drmohpioneer/remote-for-lg-tv/issues/new?template=tv-report.yml).
 
 ## How it got good
 
