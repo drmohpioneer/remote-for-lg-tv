@@ -63,7 +63,7 @@ To switch the TV on from the phone, look in the TV settings for **Turn on via Wi
 |---|---|---|---|
 | LG 43UM7340PVA | 4.1 | iPhone 16, iOS 27 | Works |
 
-The original app was tested on this model. The public version has been tested in the iPhone simulator with a simulated TV. To report another model, open **Issues > New issue > My TV report**.
+This public version was installed from a Mac with the steps above and tried on this TV. To report another model, open **Issues > New issue > My TV report**.
 
 ## How it got good
 
