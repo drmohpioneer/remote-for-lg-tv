@@ -1,0 +1,9 @@
+.DS_Store
+xcuserdata/
+build/
+dist/
+DerivedData/
+__pycache__/
+Config/Local.xcconfig
+!LGRemote/Assets.xcassets/AppIcon.appiconset/AppIcon.png
+!docs/screenshots/*.png

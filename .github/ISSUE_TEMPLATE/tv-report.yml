@@ -1,0 +1,24 @@
+name: My TV report
+description: Tell others whether it works with your TV
+title: "[TV] "
+labels: [tv-report]
+body:
+  - type: input
+    attributes: {label: TV model, placeholder: 43UM7340PVA}
+    validations: {required: true}
+  - type: input
+    attributes: {label: webOS version, placeholder: "TV Settings > Support > TV Information"}
+  - type: input
+    attributes: {label: iPhone and iOS version}
+  - type: checkboxes
+    attributes:
+      label: What works?
+      options:
+        - label: The app found the TV by itself
+        - label: Pairing with the code
+        - label: Touchpad
+        - label: Air Mouse
+        - label: Typing in YouTube
+        - label: Switching the TV on
+  - type: textarea
+    attributes: {label: Anything wrong or missing?}

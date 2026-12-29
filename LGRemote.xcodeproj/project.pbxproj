@@ -1,0 +1,528 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		018F70CC4C318CE8D114B0BE /* BottomDockView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 577074A192D2FE1E19F7A21B /* BottomDockView.swift */; };
+		1A8E4B5E71B7BA50B07F255A /* SSDPDiscovery.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17F2E4E2F367C5C9A368A447 /* SSDPDiscovery.swift */; };
+		1EAEBB815F83BDBB87AB93A7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 798B7AAB526EE67A5558AF6A /* Assets.xcassets */; };
+		1FC878125FEBBA9C9B21EF0C /* LGRemoteTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B8C04EFE908C3BB70027A39 /* LGRemoteTests.swift */; };
+		2D0F5214A8D971B5D2DFB3E6 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = F30448FBC4980E7291D6C020 /* DesignSystem.swift */; };
+		477D7FF49FBFA7AA65C69300 /* LGTVClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F6ECA247B31918AB70BFE42 /* LGTVClient.swift */; };
+		667B7D4B7BC3EC624683CD65 /* ClassicRemoteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 956A4064F4088B55266639DB /* ClassicRemoteView.swift */; };
+		79B392FCE0AE13EA3724C154 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4E5CA5397CBE151F6642002 /* ContentView.swift */; };
+		83A84986917D3763B8C4A41A /* TVModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06F1755F9FC13FED69B98E11 /* TVModels.swift */; };
+		86D5CE6DFAE2D2F8F4677C29 /* LGRemoteApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3A260012EBFD9968B704C04 /* LGRemoteApp.swift */; };
+		90E10F2C8422ACEC175AD1F3 /* SheetsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E22DD6C2933879F6ED5D931 /* SheetsView.swift */; };
+		93DA534D7E8413B995FC7642 /* SSAPProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 092F848640DC45F624412EFA /* SSAPProtocol.swift */; };
+		A736B5F84D1079D08AE116C7 /* PointerPadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08751A4E04088F73BEB0C2EB /* PointerPadView.swift */; };
+		AD49DB963CF8FBA6216CEC2C /* LowLatencyPointerSocket.swift in Sources */ = {isa = PBXBuildFile; fileRef = C85FAF70C16048A0652CC32B /* LowLatencyPointerSocket.swift */; };
+		BF48DDD8FF2491ACAB9F437B /* WakeOnLAN.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D5AE278ED9C9D43A81AC2C2 /* WakeOnLAN.swift */; };
+		D34B4A47BD02BC0BC41156EB /* AirMouseController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB5BE745C3FC80AD72ECF4F7 /* AirMouseController.swift */; };
+		F23C4400466B53EA1206990A /* Haptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = B045948FD44083E628CC4B59 /* Haptics.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		96C575D578E0C9CEFC7543E1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 16067D05AAFC5CFA4F0601B7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3ECEB29546A2FB47982F701A;
+			remoteInfo = LGRemote;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		06F1755F9FC13FED69B98E11 /* TVModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TVModels.swift; sourceTree = "<group>"; };
+		08751A4E04088F73BEB0C2EB /* PointerPadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PointerPadView.swift; sourceTree = "<group>"; };
+		092F848640DC45F624412EFA /* SSAPProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSAPProtocol.swift; sourceTree = "<group>"; };
+		0F6ECA247B31918AB70BFE42 /* LGTVClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LGTVClient.swift; sourceTree = "<group>"; };
+		17F2E4E2F367C5C9A368A447 /* SSDPDiscovery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSDPDiscovery.swift; sourceTree = "<group>"; };
+		1E22DD6C2933879F6ED5D931 /* SheetsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SheetsView.swift; sourceTree = "<group>"; };
+		23D729FBA5D1E1D76E1BC997 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		4D5AE278ED9C9D43A81AC2C2 /* WakeOnLAN.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WakeOnLAN.swift; sourceTree = "<group>"; };
+		577074A192D2FE1E19F7A21B /* BottomDockView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BottomDockView.swift; sourceTree = "<group>"; };
+		798B7AAB526EE67A5558AF6A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7FF3A2D1C71421BB9F7C99F4 /* LGRemoteTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = LGRemoteTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		956A4064F4088B55266639DB /* ClassicRemoteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassicRemoteView.swift; sourceTree = "<group>"; };
+		9B8C04EFE908C3BB70027A39 /* LGRemoteTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LGRemoteTests.swift; sourceTree = "<group>"; };
+		B045948FD44083E628CC4B59 /* Haptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Haptics.swift; sourceTree = "<group>"; };
+		C85FAF70C16048A0652CC32B /* LowLatencyPointerSocket.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LowLatencyPointerSocket.swift; sourceTree = "<group>"; };
+		DB82B456F351AF7CB0C582F0 /* LGRemote.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LGRemote.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F30448FBC4980E7291D6C020 /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		F3A260012EBFD9968B704C04 /* LGRemoteApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LGRemoteApp.swift; sourceTree = "<group>"; };
+		F4E5CA5397CBE151F6642002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		FB5BE745C3FC80AD72ECF4F7 /* AirMouseController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AirMouseController.swift; sourceTree = "<group>"; };
+		FE7D01D09233AF2E162AC249 /* App.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = App.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0B62E6CEED518747B5F1CC2C /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				0F6ECA247B31918AB70BFE42 /* LGTVClient.swift */,
+				C85FAF70C16048A0652CC32B /* LowLatencyPointerSocket.swift */,
+				092F848640DC45F624412EFA /* SSAPProtocol.swift */,
+				17F2E4E2F367C5C9A368A447 /* SSDPDiscovery.swift */,
+				4D5AE278ED9C9D43A81AC2C2 /* WakeOnLAN.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		1ECF8E90A0986C8E4ED60901 = {
+			isa = PBXGroup;
+			children = (
+				CC215361E21E6E689BDD4D7A /* Config */,
+				5C241F4ED6DF60EE4F4F49C3 /* LGRemote */,
+				7BB6D4A0FA26D478EDA04411 /* LGRemoteTests */,
+				39E9F2675EC2598844AF3DE4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		32C083A41FD271F9729BF8DC /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				06F1755F9FC13FED69B98E11 /* TVModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		39E9F2675EC2598844AF3DE4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DB82B456F351AF7CB0C582F0 /* LGRemote.app */,
+				7FF3A2D1C71421BB9F7C99F4 /* LGRemoteTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4F3D5E2C8A572BA3BA412E7F /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				577074A192D2FE1E19F7A21B /* BottomDockView.swift */,
+				956A4064F4088B55266639DB /* ClassicRemoteView.swift */,
+				F4E5CA5397CBE151F6642002 /* ContentView.swift */,
+				F30448FBC4980E7291D6C020 /* DesignSystem.swift */,
+				B045948FD44083E628CC4B59 /* Haptics.swift */,
+				08751A4E04088F73BEB0C2EB /* PointerPadView.swift */,
+				1E22DD6C2933879F6ED5D931 /* SheetsView.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		5C241F4ED6DF60EE4F4F49C3 /* LGRemote */ = {
+			isa = PBXGroup;
+			children = (
+				798B7AAB526EE67A5558AF6A /* Assets.xcassets */,
+				23D729FBA5D1E1D76E1BC997 /* Info.plist */,
+				D89783AA2F0CF3339F657523 /* Sources */,
+			);
+			path = LGRemote;
+			sourceTree = "<group>";
+		};
+		6FA8BBAD5ED11D3DBAC986DD /* Motion */ = {
+			isa = PBXGroup;
+			children = (
+				FB5BE745C3FC80AD72ECF4F7 /* AirMouseController.swift */,
+			);
+			path = Motion;
+			sourceTree = "<group>";
+		};
+		7BB6D4A0FA26D478EDA04411 /* LGRemoteTests */ = {
+			isa = PBXGroup;
+			children = (
+				9B8C04EFE908C3BB70027A39 /* LGRemoteTests.swift */,
+			);
+			path = LGRemoteTests;
+			sourceTree = "<group>";
+		};
+		CC215361E21E6E689BDD4D7A /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				FE7D01D09233AF2E162AC249 /* App.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		D89783AA2F0CF3339F657523 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				F3A260012EBFD9968B704C04 /* LGRemoteApp.swift */,
+				32C083A41FD271F9729BF8DC /* Models */,
+				6FA8BBAD5ED11D3DBAC986DD /* Motion */,
+				0B62E6CEED518747B5F1CC2C /* Networking */,
+				4F3D5E2C8A572BA3BA412E7F /* UI */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3ECEB29546A2FB47982F701A /* LGRemote */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F1B2C1282A7F8599BB4752C7 /* Build configuration list for PBXNativeTarget "LGRemote" */;
+			buildPhases = (
+				E25611CA281A193B59A4FE69 /* Sources */,
+				0A5BF52DDABC7F2E21B0CA48 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LGRemote;
+			packageProductDependencies = (
+			);
+			productName = LGRemote;
+			productReference = DB82B456F351AF7CB0C582F0 /* LGRemote.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D195D23BE84065DB7D29FE23 /* LGRemoteTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DBA91EBD572EB31633DC31F6 /* Build configuration list for PBXNativeTarget "LGRemoteTests" */;
+			buildPhases = (
+				6CAB3E706B66944DDF4B2457 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A122FF2E1348AD02703631C5 /* PBXTargetDependency */,
+			);
+			name = LGRemoteTests;
+			packageProductDependencies = (
+			);
+			productName = LGRemoteTests;
+			productReference = 7FF3A2D1C71421BB9F7C99F4 /* LGRemoteTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		16067D05AAFC5CFA4F0601B7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					3ECEB29546A2FB47982F701A = {
+						DevelopmentTeam = "$(APP_TEAM_ID)";
+						ProvisioningStyle = Automatic;
+					};
+					D195D23BE84065DB7D29FE23 = {
+						DevelopmentTeam = "$(APP_TEAM_ID)";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 16525020E0984C01E24EF898 /* Build configuration list for PBXProject "LGRemote" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 1ECF8E90A0986C8E4ED60901;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 39E9F2675EC2598844AF3DE4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3ECEB29546A2FB47982F701A /* LGRemote */,
+				D195D23BE84065DB7D29FE23 /* LGRemoteTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0A5BF52DDABC7F2E21B0CA48 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1EAEBB815F83BDBB87AB93A7 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6CAB3E706B66944DDF4B2457 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1FC878125FEBBA9C9B21EF0C /* LGRemoteTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E25611CA281A193B59A4FE69 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D34B4A47BD02BC0BC41156EB /* AirMouseController.swift in Sources */,
+				018F70CC4C318CE8D114B0BE /* BottomDockView.swift in Sources */,
+				667B7D4B7BC3EC624683CD65 /* ClassicRemoteView.swift in Sources */,
+				79B392FCE0AE13EA3724C154 /* ContentView.swift in Sources */,
+				2D0F5214A8D971B5D2DFB3E6 /* DesignSystem.swift in Sources */,
+				F23C4400466B53EA1206990A /* Haptics.swift in Sources */,
+				86D5CE6DFAE2D2F8F4677C29 /* LGRemoteApp.swift in Sources */,
+				477D7FF49FBFA7AA65C69300 /* LGTVClient.swift in Sources */,
+				AD49DB963CF8FBA6216CEC2C /* LowLatencyPointerSocket.swift in Sources */,
+				A736B5F84D1079D08AE116C7 /* PointerPadView.swift in Sources */,
+				93DA534D7E8413B995FC7642 /* SSAPProtocol.swift in Sources */,
+				1A8E4B5E71B7BA50B07F255A /* SSDPDiscovery.swift in Sources */,
+				90E10F2C8422ACEC175AD1F3 /* SheetsView.swift in Sources */,
+				83A84986917D3763B8C4A41A /* TVModels.swift in Sources */,
+				BF48DDD8FF2491ACAB9F437B /* WakeOnLAN.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A122FF2E1348AD02703631C5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3ECEB29546A2FB47982F701A /* LGRemote */;
+			targetProxy = 96C575D578E0C9CEFC7543E1 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		285ACDF240FC4E66787584B7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LGRemote/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		32CC93A576B3A3C0D40026CA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).tests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LGRemote.app/LGRemote";
+			};
+			name = Release;
+		};
+		9083071E960B938292EBD8BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FE7D01D09233AF2E162AC249 /* App.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "$(APP_TEAM_ID)";
+				ENABLE_PREVIEWS = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		C264EB40D4A498BACAD02317 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LGRemote/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		CCBF9FACBDA2F8F19E211990 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).tests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LGRemote.app/LGRemote";
+			};
+			name = Debug;
+		};
+		E4414067232AE08618F9F7D6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FE7D01D09233AF2E162AC249 /* App.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "$(APP_TEAM_ID)";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		16525020E0984C01E24EF898 /* Build configuration list for PBXProject "LGRemote" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9083071E960B938292EBD8BF /* Debug */,
+				E4414067232AE08618F9F7D6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DBA91EBD572EB31633DC31F6 /* Build configuration list for PBXNativeTarget "LGRemoteTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CCBF9FACBDA2F8F19E211990 /* Debug */,
+				32CC93A576B3A3C0D40026CA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F1B2C1282A7F8599BB4752C7 /* Build configuration list for PBXNativeTarget "LGRemote" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				285ACDF240FC4E66787584B7 /* Debug */,
+				C264EB40D4A498BACAD02317 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 16067D05AAFC5CFA4F0601B7 /* Project object */;
+}

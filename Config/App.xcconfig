@@ -1,0 +1,6 @@
+// Shared defaults. Your own values go in Config/Local.xcconfig, which git ignores.
+// tools/install.py writes that file for you. See Config/Local.example.xcconfig.
+APP_BUNDLE_ID = com.example.tvremote
+APP_TEAM_ID =
+
+#include? "Local.xcconfig"

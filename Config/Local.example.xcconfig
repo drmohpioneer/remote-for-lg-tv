@@ -1,0 +1,5 @@
+// Copy to Local.xcconfig and fill in, or let tools/install.py do it.
+// The bundle ID must be unique: Apple refuses one that another account already uses.
+APP_BUNDLE_ID = com.yourname.tvremote
+// Paste your team identifier after the equals sign.
+APP_TEAM_ID =
